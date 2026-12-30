@@ -1,160 +1,160 @@
 [[p7zip]]
 arch = "aarch64"
-git-tree-sha1 = "905509e56ad19eb4c1c1187af1a130bf3b1ef253"
+git-tree-sha1 = "a0ffe29553bf7b8ff2826a23ef42808fb5d5bec5"
 os = "macos"
 
     [[p7zip.download]]
-    sha256 = "cddef5fbda5d1fc2a0c4275902dd01a3195a7bf801b01e6b1d605a98edd72d40"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.aarch64-apple-darwin.tar.gz"
+    sha256 = "b07dfb190ebe02c072e5b8c18578dac03102657a25dd2fbc58551b1fa099a583"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.aarch64-apple-darwin.tar.gz"
 [[p7zip]]
 arch = "aarch64"
-git-tree-sha1 = "083c934971796f0a0bfe61730873d430d087bb3a"
+git-tree-sha1 = "cab7a470fde483fb68e01ae793ccdb20cefd7e80"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "e33d0f1a7015d3a412a077fc9dcd841037b500675cc2b7f23fbb11dda1b36fa7"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.aarch64-linux-gnu.tar.gz"
+    sha256 = "ca4c896533e1ae579a154a174d0f0e2a2f3470765610f7bc846337647dee2e03"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.aarch64-linux-gnu.tar.gz"
 [[p7zip]]
 arch = "aarch64"
-git-tree-sha1 = "007426b2fd607fd0f6011414f538cb447591c355"
+git-tree-sha1 = "c45396930ff4bf1ccb03890c0739d81589428b4f"
 libc = "musl"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "d505099baeb5ec80510f6ae853f60a2231ded360441e1184e266857cb05cdeb8"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.aarch64-linux-musl.tar.gz"
+    sha256 = "414d20f6833a0888a3ccb92d9d044b45322dcac68a9b267e15940f3a344f0204"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.aarch64-linux-musl.tar.gz"
 [[p7zip]]
 arch = "aarch64"
-git-tree-sha1 = "fc86d38ab8ec9a8bdc122a953bee405c4dcd6766"
+git-tree-sha1 = "d96fe0b1b8b1867dc38a9175059f3c6a9af18554"
 os = "freebsd"
 
     [[p7zip.download]]
-    sha256 = "eaf267e6c237796cca2b73025ee4678eeb3e8ad49d283212d1f4e9acc3ca9691"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "07482e1801b07ce69f681516d7f44dab694b7e799f6dd1bddda6847dfb950155"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.aarch64-unknown-freebsd.tar.gz"
 [[p7zip]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "acc33f25c5e03e61508f0e0b992fa2947cf0b1e4"
+git-tree-sha1 = "dd5d90460852af80eaf33ddc6a81c9e4b2a70041"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "31dd5ff46aca950b46efd645b948af6a0e45762d1d697fb74331cc98aeb4872f"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "148f6be72354e3f5791e09ae765576b0c8974d555d485681db9bf701186b7069"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.armv6l-linux-gnueabihf.tar.gz"
 [[p7zip]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "573ae7836d1af734db4878d1443b4ae5d31d1fa2"
+git-tree-sha1 = "d487acccc4d611acc8b56fca979455bb3ba013a9"
 libc = "musl"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "2f0dd91bd4e1f5f16ab616265fb1390cc485aff29beaaa29e21d30975f06c63c"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "b408c2e49d668d71533942b16a75519c0bc270e7556c3477e12bf309a66af419"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.armv6l-linux-musleabihf.tar.gz"
 [[p7zip]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "0a3fcb3a04519550e3f3056b73fe3fe801c11a7b"
+git-tree-sha1 = "c5281f43cb74324aca77ad8f43d8aab96d510b20"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "bef355aa729d91b99f5c71f7b5d64d58b3a5bf4c7582c5d719955ce8538ec518"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "9853b11ff33644441c9bfd5dc927a1ed046cec69cbefe9cd6a47732931099b0d"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.armv7l-linux-gnueabihf.tar.gz"
 [[p7zip]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d820d6b993f42caae308bf6bdd35ca1c18b09bd4"
+git-tree-sha1 = "35c8ff14f5ebd95ffc634f211483c8c494e326ca"
 libc = "musl"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "53c589467acb41debe0728e0dd9da6179676d9ddc1ffc00f706ac15b7c902986"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "8e3c213f839b5514f46497e255ad411b803b2e2025589728773364a367a01231"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.armv7l-linux-musleabihf.tar.gz"
 [[p7zip]]
 arch = "i686"
-git-tree-sha1 = "c672fe1bbb24788aa7fa8a836a3930d8bf7fdca9"
+git-tree-sha1 = "3cbada1f49e280134b2c5ee2aa7f95e5e1ff4968"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "7dc29c5c1113777505b74d519de6340dd433d9a0ab6ac9463f8f1100beb69085"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.i686-linux-gnu.tar.gz"
+    sha256 = "e2bb87321f81b9bccb3e7c21efd08f43924256f81e6549099e720d64e2893a85"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.i686-linux-gnu.tar.gz"
 [[p7zip]]
 arch = "i686"
-git-tree-sha1 = "4927595d55aec795b582e468cfb3bfa8abafb0a1"
+git-tree-sha1 = "02789971a1077f8d312b0bd69955db145043af18"
 libc = "musl"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "7f1ef21d26602928cfd92733d9793ce94594c8c37e4235cb1310fde190fecf69"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.i686-linux-musl.tar.gz"
+    sha256 = "16cc403f20ce3ff83ce3f2b252a996a09fd37bd58646fc56034a4ed5e890ecc6"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.i686-linux-musl.tar.gz"
 [[p7zip]]
 arch = "i686"
-git-tree-sha1 = "a4a84a452b19f1a9252675281361fdb5094d351f"
+git-tree-sha1 = "fbb6cb79f627f056fa7c5d29704cde2814746b52"
 os = "windows"
 
     [[p7zip.download]]
-    sha256 = "3e9d7e22d62fb459999dd8a8ac4b98bd442adbccf02bda9d50601b132b93e07a"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.i686-w64-mingw32.tar.gz"
+    sha256 = "9ea49412ce5a3cee2fa3c0eaabede1fa7e97ce7bbc22a763e30a25f028493e41"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.i686-w64-mingw32.tar.gz"
 [[p7zip]]
 arch = "powerpc64le"
-git-tree-sha1 = "a1dd327e6f759dc799526bf0fe8514d4779297f7"
+git-tree-sha1 = "505c52db426b3c6475c11dbe957de22a9165b6ad"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "3aec833f0c9ed5cee426f29a34feac7a2c976d6b11f3213bd62a50a2f3edc748"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "7d7011b6b8fc53b6de8681e225fcd8b59c0da91e88fe7a1b0ba9afc84e951541"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.powerpc64le-linux-gnu.tar.gz"
 [[p7zip]]
 arch = "riscv64"
-git-tree-sha1 = "4e9c2f85964a61a83b50624f0609a675cf611fd6"
+git-tree-sha1 = "ccb667edb7e1c253b81255f22336a8774cf5715d"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "4093538c8f56f6e11ec746a08cc80a3e16656e4636860e582e6ff6a242553e04"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.riscv64-linux-gnu.tar.gz"
+    sha256 = "1619b877108406f459b7e8edc2fa95e6aa599f827fc112d29c94509d1c3718f1"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.riscv64-linux-gnu.tar.gz"
 [[p7zip]]
 arch = "x86_64"
-git-tree-sha1 = "0d80d8e1e6acfb07d43ee124698359a0da19a4d2"
+git-tree-sha1 = "83635e5d3fed482bd0f92bcece8cb961a61ac32c"
 os = "macos"
 
     [[p7zip.download]]
-    sha256 = "ed0296df3bd2912c0871d6bc72b75c6d95841b7004725236514a208b8982cf16"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.x86_64-apple-darwin.tar.gz"
+    sha256 = "f850a6ec6182111440e3712d6bbecac10a67ec2be8aed3de45eee14d061446cc"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.x86_64-apple-darwin.tar.gz"
 [[p7zip]]
 arch = "x86_64"
-git-tree-sha1 = "74a36061dfe964d243382cf828f10cd46d8175fe"
+git-tree-sha1 = "afa97c8fa050aa00cd557b74cbf78c96c3ac85fc"
 libc = "glibc"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "34237526097e68036fde82041b9e20f02c3026e53c3ff91666ba7c3c189b1fce"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.x86_64-linux-gnu.tar.gz"
+    sha256 = "a987e32c301a4651142e4ebc3c53d22d3586db4e37406ac6325aeb67dfd75264"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.x86_64-linux-gnu.tar.gz"
 [[p7zip]]
 arch = "x86_64"
-git-tree-sha1 = "38b5e071e0f2af3e42bc7cd60435d5a69e756427"
+git-tree-sha1 = "b26ac95898d03cc9d05536e45c6f8f7a0266ba04"
 libc = "musl"
 os = "linux"
 
     [[p7zip.download]]
-    sha256 = "0736f26eadaea3b673fe1602c712ee5356dcad8a2ab03207adc55c7cdaa698d4"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.x86_64-linux-musl.tar.gz"
+    sha256 = "56697cd307dfb43f7f2c0b4475bb790296863cd803f911dbf31ec3a37a2f5a9c"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.x86_64-linux-musl.tar.gz"
 [[p7zip]]
 arch = "x86_64"
-git-tree-sha1 = "55d684f8ff3e207d7df0deacdf1a7693dd588cff"
+git-tree-sha1 = "178389b98e90fe89a0db558c0fd827ea6644e46c"
 os = "freebsd"
 
     [[p7zip.download]]
-    sha256 = "0d4a85a3657f07f74cd5483d071bd7b2a0526e06035ed5f65df46bff0ff2953a"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "5d66d76bab0e4cec3ecd2df30f915616b66040bf1048e027982aa93dec4394d6"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.x86_64-unknown-freebsd.tar.gz"
 [[p7zip]]
 arch = "x86_64"
-git-tree-sha1 = "a008928138a44112ecb2cdb0c29bfedcfb1445d3"
+git-tree-sha1 = "ba4b68851dcefbd608697317d8f0e53ab6ffb0fe"
 os = "windows"
 
     [[p7zip.download]]
-    sha256 = "f0f1cab48e53e09d9ecabc587c002a3b25fb4bed5eb6386a10f4fdb3d4927bcd"
-    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.6+0/p7zip.v17.8.6.x86_64-w64-mingw32.tar.gz"
+    sha256 = "acdad2ce2b9755647edc2f4f144ce9457855a99289746ac75a0642b21f98b7e2"
+    url = "https://github.com/JuliaBinaryWrappers/p7zip_jll.jl/releases/download/p7zip-v17.8.7+0/p7zip.v17.8.7.x86_64-w64-mingw32.tar.gz"
